@@ -68,67 +68,128 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "id": 0,
-  "name": "string",
-  "symbol": "string",
-  "slug": "string",
-  "url": "https://example.com/...",
-  "logo": "string",
-  "category": "string",
-  "status": "string",
+  "id": 1975,
+  "name": "Chainlink",
+  "symbol": "LINK",
+  "slug": "chainlink",
+  "url": "https://coinmarketcap.com/currencies/chainlink/",
+  "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1975.png",
+  "category": "token",
+  "status": "active",
   "currency": "USD",
-  "rank": 0,
-  "price": 0.0,
-  "percent_change_1h": 0.0,
-  "percent_change_24h": 0.0,
-  "percent_change_7d": 0.0,
-  "percent_change_30d": 0.0,
-  "percent_change_1y": 0.0,
-  "percent_change_ytd": 0.0,
-  "market_cap": 0.0,
-  "market_cap_change_24h": 0.0,
-  "fully_diluted_market_cap": 0.0,
-  "market_cap_dominance": 0.0,
-  "volume_24h": 0.0,
-  "volume_change_24h": 0.0,
-  "volume_rank": 0,
-  "low_24h": 0.0,
-  "high_24h": 0.0,
-  "low_52w": 0.0,
-  "high_52w": 0.0,
-  "all_time_high": 0.0,
-  "all_time_high_date": "2026-01-01T12:00:00Z",
-  "all_time_low": 0.0,
-  "all_time_low_date": "2026-01-01T12:00:00Z",
-  "circulating_supply": 0.0,
-  "total_supply": 0.0,
-  "max_supply": 0.0,
-  "holder_count": 0,
-  "watchlist_count": 0,
-  "date_added": "string",
-  "date_launched": "string",
-  "last_updated": "string",
+  "rank": 14,
+  "price": 6.956750949411708,
+  "percent_change_1h": 0.416132899291,
+  "percent_change_24h": -2.991877005402,
+  "percent_change_7d": -6.911768554352,
+  "percent_change_30d": -25.441161538565,
+  "percent_change_1y": -48.870708058055,
+  "percent_change_ytd": -44.727,
+  "market_cap": 5334784259.809651,
+  "market_cap_change_24h": -2.991877005402,
+  "fully_diluted_market_cap": 6956750949.41,
+  "market_cap_dominance": 0.3183,
+  "volume_24h": 242863442.77576748,
+  "volume_change_24h": 68.49676506901,
+  "volume_rank": 30,
+  "low_24h": 6.743008551457383,
+  "high_24h": 7.267701143240762,
+  "low_52w": 6.743008551457383,
+  "high_52w": 15.743939944272617,
+  "all_time_high": 52.87608912,
+  "all_time_high_date": "2021-05-10T00:09:09.000Z",
+  "all_time_low": 0.1262969970703125,
+  "all_time_low_date": "2017-09-23T16:04:28.000Z",
+  "circulating_supply": 766849970.424884,
+  "total_supply": 1000000000.0,
+  "max_supply": 1000000000.0,
+  "holder_count": 930940,
+  "watchlist_count": 1451276,
+  "date_added": "2017-09-20T00:00:00.000Z",
+  "date_launched": "2017-09-08T00:00:00.000Z",
+  "last_updated": "2026-12-15T13:21:12.133Z",
   "tags": [
-    "string"
+    "Platform",
+    "Cosmos Ecosystem",
+    "DeFi",
+    "Privacy",
+    "Interoperability"
   ],
-  "links": {},
+  "links": {
+    "website": [
+      "https://chain.link/"
+    ],
+    "technical_doc": [
+      "https://chain.link/whitepaper"
+    ],
+    "explorer": [
+      "https://etherscan.io/token/0x514910771af9ca656af840dff83e8264ecf986ca",
+      "https://bscscan.com/token/0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+      "https://solscan.io/token/LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L"
+    ],
+    "source_code": [
+      "https://github.com/smartcontractkit/chainlink"
+    ],
+    "message_board": [
+      "https://blog.chain.link/"
+    ],
+    "chat": [
+      "https://t.me/chainlinkofficial"
+    ],
+    "announcement": [
+      "https://blog.chain.link/"
+    ],
+    "reddit": [
+      "https://reddit.com/r/chainlink"
+    ],
+    "facebook": [
+      "https://www.facebook.com/chainlink.smartcontract"
+    ],
+    "twitter": [
+      "https://twitter.com/Chainlink"
+    ]
+  },
   "platforms": [
     {
-      "platform": "string",
-      "contract_address": "string",
-      "explorer_url": "https://example.com/..."
+      "platform": "Ethereum",
+      "contract_address": "0x514910771af9ca656af840dff83e8264ecf986ca",
+      "explorer_url": "https://etherscan.io/token/0x514910771af9ca656af840dff83e8264ecf986ca"
+    },
+    {
+      "platform": "BNB Smart Chain (BEP20)",
+      "contract_address": "0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd",
+      "explorer_url": "https://bscscan.com/token/0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd"
+    },
+    {
+      "platform": "Solana",
+      "contract_address": "LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L",
+      "explorer_url": "https://solscan.io/token/LinkhB3afbBKb2EQQu7s7umdZceV3wcvAUJhQAfQ23L"
     }
   ],
   "related_coins": [
     {
-      "name": "string",
-      "slug": "string",
-      "url": "https://example.com/...",
-      "price": 0.0,
-      "percent_change_24h": 0.0
+      "name": "Uniswap",
+      "slug": "uniswap",
+      "url": "https://coinmarketcap.com/currencies/uniswap/",
+      "price": 3.908902171194401,
+      "percent_change_24h": -2.181317251459
+    },
+    {
+      "name": "Oasis",
+      "slug": "oasis-network",
+      "url": "https://coinmarketcap.com/currencies/oasis-network/",
+      "price": 0.0033694727009295987,
+      "percent_change_24h": -5.057741247693
+    },
+    {
+      "name": "Band",
+      "slug": "band-protocol",
+      "url": "https://coinmarketcap.com/currencies/band-protocol/",
+      "price": 0.11565658018642412,
+      "percent_change_24h": -3.86220968237
     }
   ],
-  "description": "string",
+  "description": "What Is Chainlink (LINK)?\n\nFounded in 2017, Chainlink is the standard for onchain finance, enabling high-quality data, secure cross-chain interoperability, and compliant connectivity across global markets. Chainlink powers leading tokenized assets, financial institutions, market infrastructures, and decentralized applications by providing secure access to real-world data, cross-chain messaging…",
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -174,37 +235,107 @@ Values are type placeholders from the API's published schema, not real data.
 ```json
 {
   "currency": "USD",
-  "sort": "string",
-  "total_coins": 0,
-  "returned_results": 0,
+  "sort": "market_cap",
+  "total_coins": 7685,
+  "returned_results": 100,
   "results": [
     {
-      "rank": 0,
-      "id": 0,
-      "name": "string",
-      "symbol": "string",
-      "slug": "string",
-      "url": "https://example.com/...",
-      "logo": "string",
+      "rank": 1,
+      "id": 1,
+      "name": "Bitcoin",
+      "symbol": "BTC",
+      "slug": "bitcoin",
+      "url": "https://coinmarketcap.com/currencies/bitcoin/",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1.png",
       "currency": "USD",
-      "price": 0.0,
-      "market_cap": 0.0,
-      "fully_diluted_market_cap": 0.0,
-      "volume_24h": 0.0,
-      "market_cap_dominance": 0.0,
-      "percent_change_1h": 0.0,
-      "percent_change_24h": 0.0,
-      "percent_change_7d": 0.0,
-      "percent_change_30d": 0.0,
-      "percent_change_1y": 0.0,
-      "circulating_supply": 0.0,
-      "total_supply": 0.0,
-      "max_supply": 0.0,
-      "market_pair_count": 0,
-      "date_added": "string",
-      "last_updated": "string",
+      "price": 45899.29007045168,
+      "market_cap": 923490273770.7325,
+      "fully_diluted_market_cap": 963885091479.49,
+      "volume_24h": 32152925352.97789,
+      "market_cap_dominance": 55.049,
+      "percent_change_1h": 1.020872021016,
+      "percent_change_24h": -1.806853928173,
+      "percent_change_7d": -3.507630498389,
+      "percent_change_30d": -29.934840269329,
+      "percent_change_1y": -48.807824778529,
+      "circulating_supply": 20119925.0,
+      "total_supply": 20119925.0,
+      "max_supply": 21000000.0,
+      "market_pair_count": 12815,
+      "date_added": "2010-07-13T00:00:00.000Z",
+      "last_updated": "2026-12-15T13:04:57.031Z",
       "tags": [
-        "string"
+        "mineable",
+        "pow",
+        "sha-256",
+        "store-of-value",
+        "state-channel"
+      ]
+    },
+    {
+      "rank": 10,
+      "id": 1437,
+      "name": "Zcash",
+      "symbol": "ZEC",
+      "slug": "zcash",
+      "url": "https://coinmarketcap.com/currencies/zcash/",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1437.png",
+      "currency": "USD",
+      "price": 632.6174366307818,
+      "market_cap": 10763398575.980124,
+      "fully_diluted_market_cap": 13284966169.25,
+      "volume_24h": 826236819.7495775,
+      "market_cap_dominance": 0.6416,
+      "percent_change_1h": 0.748963917843,
+      "percent_change_24h": -10.262492296547,
+      "percent_change_7d": -16.357267513556,
+      "percent_change_30d": -31.232476888071,
+      "percent_change_1y": 54.083425028148,
+      "circulating_supply": 17014071.93785907,
+      "total_supply": 17014071.93785907,
+      "max_supply": 21000000.0,
+      "market_pair_count": 711,
+      "date_added": "2016-10-29T00:00:00.000Z",
+      "last_updated": "2026-12-15T13:04:57.133Z",
+      "tags": [
+        "mineable",
+        "pow",
+        "equihash",
+        "medium-of-exchange",
+        "privacy"
+      ]
+    },
+    {
+      "rank": 14,
+      "id": 1975,
+      "name": "Chainlink",
+      "symbol": "LINK",
+      "slug": "chainlink",
+      "url": "https://coinmarketcap.com/currencies/chainlink/",
+      "logo": "https://s2.coinmarketcap.com/static/img/coins/64x64/1975.png",
+      "currency": "USD",
+      "price": 6.981049096729554,
+      "market_cap": 5353417293.361721,
+      "fully_diluted_market_cap": 6981049096.73,
+      "volume_24h": 242712264.24334064,
+      "market_cap_dominance": 0.3191,
+      "percent_change_1h": 0.938685880677,
+      "percent_change_24h": -2.80059943487,
+      "percent_change_7d": -6.941204532039,
+      "percent_change_30d": -25.136602714094,
+      "percent_change_1y": -48.929127507183,
+      "circulating_supply": 766849970.424884,
+      "total_supply": 1000000000.0,
+      "max_supply": 1000000000.0,
+      "market_pair_count": 2326,
+      "date_added": "2017-09-20T00:00:00.000Z",
+      "last_updated": "2026-12-15T13:04:57.066Z",
+      "tags": [
+        "platform",
+        "cosmos-ecosystem",
+        "defi",
+        "privacy",
+        "interoperability"
       ]
     }
   ],
