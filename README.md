@@ -2,14 +2,14 @@
 
 Scrape CoinMarketCap with a JSON API. This repo has working Python examples for DataGuru's CoinMarketCap scraper APIs: CoinMarketCap Coin Details and CoinMarketCap Coin Listings.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## CoinMarketCap APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [CoinMarketCap Coin Details](#coinmarketcap-coin-details) | Get a cryptocurrency's details from its CoinMarketCap page, including USD price, rank, market cap, volume, price changes, 24h/52-week/all-time highs and lows, supply, contract addresses, links, tags and description. | $0.0022 | [https://dataguru.cc/apis/coinmarketcap-coin-details/](https://dataguru.cc/apis/coinmarketcap-coin-details/) |
-| [CoinMarketCap Coin Listings](#coinmarketcap-coin-listings) | Get CoinMarketCap's ranked cryptocurrency list with each coin's price, market cap, 24h volume, supply and 1h/24h/7d/30d/1y price changes in your chosen currency. | $0.0012 | [https://dataguru.cc/apis/coinmarketcap-coin-listings/](https://dataguru.cc/apis/coinmarketcap-coin-listings/) |
+| [CoinMarketCap Coin Details](#coinmarketcap-coin-details) | Get a cryptocurrency's details from its CoinMarketCap page, including USD price, rank, market cap, volume, price changes, 24h/52-week/all-time highs and lows, supply, contract addresses, links, tags and description. | $0.0006 | [https://dataguru.cc/apis/coinmarketcap-coin-details/](https://dataguru.cc/apis/coinmarketcap-coin-details/) |
+| [CoinMarketCap Coin Listings](#coinmarketcap-coin-listings) | Get CoinMarketCap's ranked cryptocurrency list with each coin's price, market cap, 24h volume, supply and 1h/24h/7d/30d/1y price changes in your chosen currency. | $0.0006 | [https://dataguru.cc/apis/coinmarketcap-coin-listings/](https://dataguru.cc/apis/coinmarketcap-coin-listings/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a cryptocurrency's details from its CoinMarketCap page, including USD price, rank, market cap, volume, price changes, 24h/52-week/all-time highs and lows, supply, contract addresses, links, tags and description.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coinmarketcap/coins/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/coinmarketcap-coin-details/
 - Documentation: https://dataguru.cc/documentation/coinmarketcap-coin-details/
@@ -208,7 +208,7 @@ Values are type placeholders from the API's published schema, not real data.
 Get CoinMarketCap's ranked cryptocurrency list with each coin's price, market cap, 24h volume, supply and 1h/24h/7d/30d/1y price changes in your chosen currency.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/coinmarketcap/coins/listings`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/coinmarketcap-coin-listings/
 - Documentation: https://dataguru.cc/documentation/coinmarketcap-coin-listings/
